@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+    transition: .3s;
+}
+
+.dark {
+    background: rgb(37, 37, 37);
+    color: rgb(116, 116, 116);
+}
+
+.card {
+    padding: 10px;
+    background: rgb(233, 233, 233);
+    margin: 5px 0;
+    border-radius: 5px;
+}
+
+.hidden {
+    display: none;
+}
+
+.fixed-size {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            margin: 5px;
+            border: 1px solid rgb(207, 207, 207);
+        }
